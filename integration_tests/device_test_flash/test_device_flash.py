@@ -153,7 +153,7 @@ def _compile(model):
         model.file(BUILD_ERROR).write_text(f"build: {e}")
 
 
-EXTRA_FLAGS = ""  # extra app compiler flags (conftest --extra-flags), e.g. -DFAST_FLASH_BOOST_SCLK_HZ=100000000
+EXTRA_FLAGS = ""  # extra app compiler flags (conftest --extra-flags), e.g. -DTFLMC_PRINT_TENSORS
 
 
 def build_all(models):

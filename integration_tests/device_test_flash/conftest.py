@@ -24,7 +24,7 @@ def pytest_addoption(parser):
     except ValueError:
         pass  # already added by device_test_sim/conftest.py in the same session
     parser.addoption("--run-on", default="xsim", choices=("xsim", "hw"), help="Run in xsim or on a board")
-    parser.addoption("--extra-flags", default="", help="Extra app compiler flags, e.g. -DFAST_FLASH_BOOST_SCLK_HZ=100000000")
+    parser.addoption("--extra-flags", default="", help="Extra app compiler flags, e.g. -DTFLMC_PRINT_TENSORS")
     parser.addoption("--adapter-id", default=None, help="xTAG serial of the board (see xrun -l); needed with --run-on hw")
 
 

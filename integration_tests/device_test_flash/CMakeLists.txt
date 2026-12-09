@@ -31,7 +31,7 @@ set(APP_CXX_SRCS
   src/main.cpp
   ${MODEL_DIR}/model.tflite.cpp
 )
-# EXTRA_FLAGS: extra compiler flags (test --extra-flags), e.g. -DFAST_FLASH_BOOST_SCLK_HZ=100000000
+# EXTRA_FLAGS: extra compiler flags (test --extra-flags), e.g. -DTFLMC_PRINT_TENSORS
 set(FLASH_TEST_FLAGS -O3 -g ${XSCOPE_FLAGS} ${CUSTOM_COMP_FLAGS} ${EXTRA_FLAGS})
 
 # -DPROFILE=ON: per-operator init/prepare/invoke times from the generated model code
